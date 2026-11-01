@@ -504,20 +504,22 @@ export function Skills() {
 
         /* ── Skills grid ── */
         .skills-grid {
-          display: grid;
-          grid-template-columns: 1fr;
+          display: flex;
+          flex-wrap: wrap;
+          justify-content: center;
           gap: clamp(14px, 2vw, 24px);
-          justify-items: center;
-          align-items: stretch;
+        }
+        .skills-grid .skill-card {
+          flex: 0 1 100%;
         }
         @media (min-width: 640px) {
-          .skills-grid { grid-template-columns: repeat(2, 1fr); }
+          .skills-grid .skill-card { flex: 0 1 calc(50% - clamp(7px, 1vw, 12px)); }
         }
         @media (min-width: 1024px) {
-          .skills-grid { grid-template-columns: repeat(3, 1fr); }
+          .skills-grid .skill-card { flex: 0 1 calc(33.333% - clamp(10px, 1.4vw, 16px)); }
         }
         @media (min-width: 1280px) {
-          .skills-grid { grid-template-columns: repeat(4, 1fr); }
+          .skills-grid .skill-card { flex: 0 1 calc(25% - clamp(11px, 1.6vw, 18px)); }
         }
 
         /* ── Skill card ── */
@@ -543,6 +545,7 @@ export function Skills() {
           cursor: default;
           width: 100%;
           max-width: 280px;
+          min-width: 200px;
         }
         .skill-card:hover {
           transform: translateY(-4px);
