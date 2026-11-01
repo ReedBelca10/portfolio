@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import { useTranslations } from 'next-intl';
 
 const CYAN = "#00D9FF";
@@ -70,18 +69,6 @@ export function About() {
           grid-template-columns: 1fr;
           gap: clamp(40px, 6vw, 80px);
           align-items: center;
-        }
-        @media (min-width: 1280px) {
-          .about-grid {
-            grid-template-columns: 1fr 1fr;
-            align-items: stretch;
-          }
-        }
-        @media (min-width: 1536px) {
-          .about-grid {
-            grid-template-columns: 7fr 5fr; /* Text is wider than image on very large screens */
-            gap: 120px;
-          }
         }
 
         /* ── Text Card ── */
@@ -206,8 +193,8 @@ export function About() {
             <div className="about-ctag-bottom">&lt;/p&gt;</div>
           </div>
 
-          {/* Photo */}
-          <div className="about-image-wrap">
+          {/* Photo — hidden for now */}
+          {/* <div className="about-image-wrap">
             <div className="about-image-inner">
               <Image
                 src="/me.png"
@@ -217,7 +204,7 @@ export function About() {
                 sizes="(max-width: 1280px) 100vw, 50vw"
               />
             </div>
-          </div>
+          </div> */}
         </div>
       </div>
     </section>
