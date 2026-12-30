@@ -39,10 +39,10 @@
       "about": {
         "title": "À Propos de Moi",
         "hello": "Bonjour !",
-        "p1": "Je m'appelle Caleb et je me spécialise dans l'ingénierie de systèmes web et mobiles full-stack en utilisant des écosystèmes modernes tels que <hl>Next.js</hl>, <hl>NestJS</hl> et <hl>Flutter</hl>.",
-        "p2": "Je suis un professionnel très motivé, dédié à la stabilité architecturale, écrivant un code propre, robuste, bien testé et évolutif. Je fais le lien entre la conception technique de projet et une exécution propre pour fournir des solutions numériques fiables de bout en bout.",
-        "p3": "Quand je ne code pas ou n'optimise pas des requêtes de base de données, j'aime <hl>concevoir des interfaces modernes sur Figma</hl>, <hl>analyser des flux de travail de systèmes complexes</hl>, ou me plonger dans la documentation technique. J'aime aussi nourrir ma curiosité en <hl>lisant</hl>, en <hl>explorant des concepts philosophiques</hl>, en <hl>créant du contenu numérique</hl> notamment pour <hl>YouTube</hl>, ou en me détendant avec une bonne <hl>session de jeu vidéo</hl>.",
-        "p4": "J'adore créer des plateformes impactantes qui résolvent des problèmes concrets et repousser continuellement les limites de mes capacités techniques."
+        "p1": "Je m'appelle Caleb et je conçois des applications web et mobiles full-stack autour d'écosystèmes modernes comme <hl>Next.js</hl>, <hl>NestJS</hl> et <hl>Flutter</hl>.",
+        "p2": "Attaché à la qualité et à la stabilité architecturale, j'écris un code propre, robuste, bien testé et évolutif. J'aime faire le lien entre la conception technique et l'exécution pour livrer des solutions numériques fiables de bout en bout.",
+        "p3": "Quand je ne code pas ou n'optimise pas des requêtes de base de données, j'aime <hl>concevoir des interfaces modernes sur Figma</hl>, <hl>analyser des flux de systèmes complexes</hl> ou me plonger dans la documentation technique. En parallèle, j'exerce mon esprit et ma créativité à travers la <hl>lecture</hl>, l'<hl>exploration de concepts philosophiques</hl>, les parties d'<hl>échecs</hl>, ainsi que le <hl>montage vidéo</hl> et la <hl>création de contenu numérique</hl>, notamment pour <hl>YouTube</hl>. Pour me détendre, je regarde des <hl>animés</hl>, des <hl>films et des séries télévisées</hl>.",
+        "p4": "Mon objectif : bâtir des plateformes utiles qui répondent à des problèmes concrets, tout en continuant à apprendre et à repousser mes limites techniques."
       },
       "projects": {
         "title": "Travaux",

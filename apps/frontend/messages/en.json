@@ -39,10 +39,10 @@
       "about": {
         "title": "About Me",
         "hello": "Hello!",
-        "p1": "My name is Caleb and I specialize in engineering full-stack web and mobile systems utilizing modern ecosystems like <hl>Next.js</hl>, <hl>NestJS</hl>, and <hl>Flutter</hl>.",
-        "p2": "I am a highly motivated professional dedicated to architectural stability, writing clean, robust, and well-tested code that scales. I bridge the gap between technical project design and clean execution to deliver reliable, end-to-end digital solutions.",
-        "p3": "When I'm not coding or optimizing database queries, I enjoy <hl>designing modern interfaces in Figma</hl>, <hl>analyzing complex system workflows</hl>, or diving into technical documentation. I also like to fuel my curiosity by <hl>reading</hl>, <hl>exploring philosophical concepts</hl>, <hl>creating digital</hl> content especially for <hl>YouTube</hl>, or unwinding with a good <hl>gaming session</hl>.",
-        "p4": "I love building impactful platforms that solve real-world problems and continuously pushing the boundaries of my technical capabilities."
+        "p1": "My name is Caleb, and I build full-stack web and mobile applications using modern ecosystems like <hl>Next.js</hl>, <hl>NestJS</hl>, and <hl>Flutter</hl>.",
+        "p2": "Committed to code quality and architectural stability, I write clean, robust, well-tested, and scalable code. I bridge technical design and execution to deliver reliable, end-to-end digital solutions.",
+        "p3": "When I'm not coding or optimizing database queries, I enjoy <hl>designing modern interfaces in Figma</hl>, <hl>analyzing complex system workflows</hl>, or diving into technical documentation. I also engage my mind and creativity through <hl>reading</hl>, <hl>exploring philosophical concepts</hl>, playing <hl>chess</hl>, <hl>video editing</hl>, and <hl>creating digital content</hl>, especially for <hl>YouTube</hl>. To unwind, I like watching <hl>anime</hl>, <hl>movies, and TV series</hl>.",
+        "p4": "My goal is to build meaningful platforms that solve real-world problems while constantly learning and pushing my technical boundaries."
       },
       "projects": {
         "title": "Works",
