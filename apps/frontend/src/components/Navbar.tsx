@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useRef, useEffect } from 'react';
+import Image from 'next/image';
 import { Link, usePathname } from '@/i18n';
 import { useDebounce } from '../hooks/useDebounce';
 import { useTranslations } from 'next-intl';
@@ -153,9 +154,17 @@ export function Navbar({
         <div className="h-full flex items-center justify-between">
           
           {/* Left: Brand logo <ca/> */}
-          <div className={clsx("relative flex items-center transition-opacity duration-300", searchOpen && "opacity-40")}>
-            <Link href="/" className="font-bold md:font-medium text-[#00D9FF] no-underline hover:opacity-80 transition-opacity" style={{ fontSize: 'clamp(22px, 2vw, 32px)', textDecoration: 'none' }}>
-              &lt;ca/&gt;
+          <div className={clsx("relative flex items-center shrink-0 transition-opacity duration-300", searchOpen && "opacity-40")}>
+            <Link href="/" className="flex items-center no-underline hover:opacity-80 transition-opacity" aria-label="Caleb Adjeoda - Home">
+              <Image
+                src="/logo.png"
+                alt="Caleb Adjeoda"
+                width={445}
+                height={128}
+                priority
+                unoptimized
+                className="h-[24px] sm:h-[28px] md:h-[34px] lg:h-[42px] w-auto object-contain"
+              />
             </Link>
           </div>
 
