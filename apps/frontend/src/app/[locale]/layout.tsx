@@ -44,9 +44,9 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       creator: '@calebadjeoda', // Example handle
     },
     icons: {
-      icon: '/icon.png',
-      shortcut: '/icon.png',
-      apple: '/icon.png',
+      icon: '/file_00000000ac3891f4ba875adc3d84cdc4.png',
+      shortcut: '/file_00000000ac3891f4ba875adc3d84cdc4.png',
+      apple: '/file_00000000ac3891f4ba875adc3d84cdc4.png',
     },
     alternates: {
       languages: {

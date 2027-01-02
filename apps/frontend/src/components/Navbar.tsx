@@ -157,13 +157,13 @@ export function Navbar({
           <div className={clsx("relative flex items-center shrink-0 transition-opacity duration-300", searchOpen && "opacity-40")}>
             <Link href="/" className="flex items-center no-underline hover:opacity-80 transition-opacity" aria-label="Caleb Adjeoda - Home">
               <Image
-                src="/logo.png"
+                src="/file_00000000ac3891f4ba875adc3d84cdc4.png"
                 alt="Caleb Adjeoda"
-                width={445}
-                height={128}
+                width={1774}
+                height={887}
                 priority
                 unoptimized
-                className="h-[24px] sm:h-[28px] md:h-[34px] lg:h-[42px] w-auto object-contain"
+                className="h-[32px] sm:h-[42px] md:h-[52px] lg:h-[62px] xl:h-[70px] 2xl:h-[76px] w-auto object-contain -ml-[5px] sm:-ml-[8px] md:-ml-[10px] lg:-ml-[12px] xl:-ml-[14px] 2xl:-ml-[16px]"
               />
             </Link>
           </div>
